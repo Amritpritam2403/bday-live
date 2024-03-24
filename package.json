@@ -13,8 +13,10 @@
     "web-vitals": "^2.1.4"
   },
   "scripts": {
-    "start": "react-scripts start",
-    "build": "react-scripts build",
+    "predeploy": "npm run build",
+    "deploy": "gh-pages -d build",
+    "start": "node init && react-scripts start",
+    "build": "node init && react-scripts build",
     "test": "echo \"Error: no test specified\" && exit 1",
     "eject": "react-scripts eject"
   },
@@ -39,5 +41,6 @@
   "devDependencies": {
     "react-scripts": "^5.0.1",
     "webpack": "^5.90.3"
-  }
+  },
+  "homepage": "https://amritpritam2403.github.io/bday-live/"
 }
